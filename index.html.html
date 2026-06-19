@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Swati Gusain — Growth &amp; Marketing Leader</title>
+<meta name="description" content="Swati Gusain — growth and marketing leader with 12+ years scaling products from 0 to 1 to 100 across sports, media, OTT, F&B and insurtech. Ex-Disney, Hotstar. ISB & NIT." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#ECEEE8;
+    --surface:#F6F7F3;
+    --ink:#16302A;
+    --ink-2:#3E5650;
+    --muted:#6E7A72;
+    --accent:#E2552B;
+    --accent-press:#BE401C;
+    --line:#C9CFC4;
+    --line-soft:#D9DDD4;
+
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"Hanken Grotesk", system-ui, -apple-system, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, monospace;
+
+    --max:1120px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:inherit;}
+  ::selection{background:var(--accent);color:#fff;}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--accent-press);
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:26px;height:1px;background:var(--accent);display:inline-block;
+  }
+
+  /* ---------- top bar ---------- */
+  header.bar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(236,238,232,0.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, background .3s ease;
+  }
+  header.bar.scrolled{border-color:var(--line-soft);}
+  .bar-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    height:64px;
+  }
+  .brand{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:19px;
+    letter-spacing:-0.01em;
+    text-decoration:none;
+  }
+  .brand b{color:var(--accent);font-weight:600;}
+  .bar nav{display:flex;gap:26px;align-items:center;}
+  .bar nav a{
+    font-family:var(--mono);
+    font-size:12px;letter-spacing:0.08em;text-transform:uppercase;
+    text-decoration:none;color:var(--ink-2);
+    transition:color .2s ease;
+  }
+  .bar nav a:hover{color:var(--accent-press);}
+  .bar nav a.cta{
+    color:var(--paper);background:var(--ink);
+    padding:9px 15px;border-radius:2px;
+  }
+  .bar nav a.cta:hover{background:var(--accent);color:#fff;}
+  @media(max-width:720px){ .bar nav a:not(.cta){display:none;} }
+
+  /* ---------- hero ---------- */
+  .hero{padding:78px 0 56px;}
+  .hero h1{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.7rem, 7vw, 5.4rem);
+    line-height:1.02;
+    letter-spacing:-0.025em;
+    margin:26px 0 0;
+    max-width:14ch;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--accent);
+  }
+  .hero .lede{
+    margin:30px 0 0;
+    max-width:54ch;
+    font-size:clamp(1.05rem,2.2vw,1.22rem);
+    color:var(--ink-2);
+  }
+  .hero .lede b{color:var(--ink);font-weight:600;}
+
+  /* ---------- hero stats ---------- */
+  .stats{
+    margin-top:54px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);
+  }
+  .stat{
+    padding:26px 22px 24px 0;
+    border-right:1px solid var(--line-soft);
+  }
+  .stat:last-child{border-right:none;}
+  .stat .num{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.4rem,4.6vw,3.3rem);
+    line-height:1;
+    letter-spacing:-0.02em;
+    display:flex;align-items:baseline;gap:2px;
+  }
+  .stat .num .suffix{font-size:0.55em;color:var(--accent);}
+  .stat .lbl{
+    font-family:var(--mono);
+    font-size:11.5px;letter-spacing:0.06em;text-transform:uppercase;
+    color:var(--muted);
+    margin-top:12px;
+    line-height:1.5;
+  }
+  @media(max-width:720px){
+    .stats{grid-template-columns:1fr 1fr;}
+    .stat{border-bottom:1px solid var(--line-soft);padding-right:18px;}
+    .stat:nth-child(2n){border-right:none;}
+  }
+
+  /* ---------- section frame ---------- */
+  section{padding:84px 0;border-top:1px solid var(--line-soft);}
+  .sec-head{margin-bottom:46px;max-width:60ch;}
+  .sec-head h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.9rem,3.6vw,2.7rem);
+    letter-spacing:-0.02em;
+    line-height:1.08;
+    margin:18px 0 0;
+  }
+  .sec-head p{color:var(--ink-2);margin:16px 0 0;}
+
+  /* ---------- ledger / outcomes ---------- */
+  .ledger{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;}
+  .ledger .row{
+    display:flex;gap:26px;align-items:flex-start;
+    padding:24px 0;
+    border-top:1px solid var(--line-soft);
+  }
+  .ledger .row .figure{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:2.1rem;
+    line-height:1;
+    letter-spacing:-0.02em;
+    color:var(--accent);
+    flex:0 0 auto;
+    min-width:108px;
+  }
+  .ledger .row .copy{font-size:0.99rem;color:var(--ink-2);}
+  .ledger .row .copy b{color:var(--ink);font-weight:600;}
+  @media(max-width:720px){ .ledger{grid-template-columns:1fr;gap:0;} }
+
+  /* ---------- experience ---------- */
+  .roles{display:grid;gap:0;}
+  .role{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:40px;
+    padding:40px 0;
+    border-top:1px solid var(--line);
+    position:relative;
+  }
+  .role .meta .when{
+    font-family:var(--mono);
+    font-size:12px;letter-spacing:0.05em;
+    color:var(--muted);
+  }
+  .role .meta .co{
+    font-family:var(--serif);
+    font-size:1.35rem;
+    font-weight:600;
+    margin-top:10px;
+    line-height:1.12;
+  }
+  .role .meta .where{
+    font-size:0.85rem;color:var(--muted);margin-top:6px;
+    font-family:var(--mono);letter-spacing:0.02em;
+  }
+  .role .body .title{
+    font-weight:700;font-size:1.02rem;margin-bottom:4px;
+  }
+  .role .body .context{
+    color:var(--muted);font-size:0.9rem;font-style:italic;
+    margin-bottom:16px;
+  }
+  .role ul{margin:0;padding:0;list-style:none;}
+  .role li{
+    position:relative;padding-left:24px;margin-bottom:11px;
+    color:var(--ink-2);font-size:0.99rem;
+  }
+  .role li::before{
+    content:"+";
+    position:absolute;left:0;top:-1px;
+    font-family:var(--mono);color:var(--accent);font-weight:700;
+  }
+  .role li b{color:var(--ink);font-weight:600;}
+  @media(max-width:720px){
+    .role{grid-template-columns:1fr;gap:18px;padding:34px 0;}
+  }
+
+  /* ---------- about ---------- */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+  .about .big{
+    font-family:var(--serif);
+    font-size:clamp(1.5rem,2.8vw,2rem);
+    line-height:1.32;
+    font-weight:400;
+    letter-spacing:-0.01em;
+  }
+  .about .big em{font-style:italic;color:var(--accent);}
+  .about .col p{color:var(--ink-2);margin:0 0 18px;}
+  .about .col p:last-child{margin-bottom:0;}
+  @media(max-width:840px){ .about{grid-template-columns:1fr;gap:30px;} }
+
+  /* ---------- toolkit ---------- */
+  .grid-2{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;}
+  @media(max-width:840px){ .grid-2{grid-template-columns:1fr;gap:40px;} }
+  .lbl-sm{
+    font-family:var(--mono);font-size:12px;letter-spacing:0.12em;
+    text-transform:uppercase;color:var(--muted);margin-bottom:18px;
+  }
+  .comp-list{list-style:none;margin:0;padding:0;}
+  .comp-list li{
+    padding:13px 0;border-bottom:1px solid var(--line-soft);
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    font-size:1.02rem;
+  }
+  .comp-list li span{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.04em;}
+  .tags{display:flex;flex-wrap:wrap;gap:9px;}
+  .tag{
+    font-family:var(--mono);font-size:12px;letter-spacing:0.02em;
+    border:1px solid var(--line);
+    padding:7px 12px;border-radius:2px;
+    color:var(--ink-2);
+    background:var(--surface);
+    transition:border-color .2s ease,color .2s ease;
+  }
+  .tag:hover{border-color:var(--accent);color:var(--accent-press);}
+
+  /* ---------- education ---------- */
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  .edu .card{
+    border:1px solid var(--line-soft);
+    background:var(--surface);
+    padding:28px;border-radius:3px;
+  }
+  .edu .card .deg{font-family:var(--serif);font-size:1.25rem;font-weight:600;}
+  .edu .card .sch{color:var(--ink-2);margin-top:6px;}
+  .edu .card .yr{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:14px;letter-spacing:0.04em;}
+  @media(max-width:720px){ .edu{grid-template-columns:1fr;gap:20px;} }
+  .certs{margin-top:34px;}
+
+  /* ---------- contact / footer ---------- */
+  .contact{
+    background:var(--ink);color:var(--paper);
+    border-top:none;
+  }
+  .contact .eyebrow{color:#E9A88F;}
+  .contact .eyebrow::before{background:var(--accent);}
+  .contact h2{color:var(--paper);}
+  .contact p{color:#B7C3BD;}
+  .contact-links{
+    margin-top:38px;display:flex;flex-wrap:wrap;gap:14px;
+  }
+  .contact-links a{
+    text-decoration:none;
+    font-family:var(--mono);font-size:13px;letter-spacing:0.04em;
+    padding:14px 20px;border:1px solid #2F4A43;border-radius:2px;
+    color:var(--paper);
+    transition:background .2s ease,border-color .2s ease,color .2s ease;
+  }
+  .contact-links a.primary{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .contact-links a:hover{background:var(--accent);border-color:var(--accent);color:#fff;}
+  footer.foot{
+    background:var(--ink);color:#8DA098;
+    padding:30px 0 44px;
+  }
+  .foot-inner{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:0.05em;
+    border-top:1px solid #2F4A43;padding-top:24px;
+  }
+  @media(max-width:560px){ .foot-inner{flex-direction:column;align-items:flex-start;gap:8px;} }
+
+  /* focus + motion */
+  a:focus-visible, .tag:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px;}
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="wrap bar-inner">
+    <a href="#top" class="brand">Swati<b>.</b>Gusain</a>
+    <nav>
+      <a href="#outcomes">Outcomes</a>
+      <a href="#experience">Experience</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact" class="cta">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">Growth &amp; Marketing Leader · 12+ years · Mumbai</span>
+    <h1 class="reveal">I take products from <em>0&nbsp;to&nbsp;1</em>, then 1&nbsp;to&nbsp;10, then <em>10&nbsp;to&nbsp;100</em>.</h1>
+    <p class="lede reveal">Twelve years building and scaling growth across <b>sports, media, OTT, F&amp;B and insurtech</b> — inside a global media company, a venture-watched insurtech, and a startup I co-founded. I started as an engineer, so every campaign ships wired to a number.</p>
+
+    <div class="stats reveal">
+      <div class="stat">
+        <div class="num"><span class="count" data-to="30">0</span><span class="suffix">×</span></div>
+        <div class="lbl">Revenue scaled<br>at SprintCo</div>
+      </div>
+      <div class="stat">
+        <div class="num"><span class="count" data-to="200">0</span><span class="suffix">%</span></div>
+        <div class="lbl">YoY MAU growth<br>Pro Kabaddi app</div>
+      </div>
+      <div class="stat">
+        <div class="num"><span class="count" data-to="90">0</span><span class="suffix">%+</span></div>
+        <div class="lbl">India awareness<br>built for a sport</div>
+      </div>
+      <div class="stat">
+        <div class="num"><span class="count" data-to="12">0</span><span class="suffix">yrs</span></div>
+        <div class="lbl">Across enterprise<br>&amp; startup</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OUTCOMES -->
+<section id="outcomes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The growth ledger</span>
+      <h2>Outcomes, not activity.</h2>
+      <p>A career reads best in multipliers. Here are the ones I'm proudest of — each tied to a launch, a team, or a stack I built to get there.</p>
+    </div>
+
+    <div class="ledger">
+      <div class="row reveal">
+        <div class="figure">~1/10</div>
+        <div class="copy"><b>CAC against category benchmark</b> at CoverSure, India's first AI-led insurance advisory — alongside a 50% lift in onboarding and activation.</div>
+      </div>
+      <div class="row reveal">
+        <div class="figure">10→120</div>
+        <div class="copy"><b>Clients scaled at SprintCo</b>, reaching 2,000+ restaurants including Burger King, Haldiram's, Subway, Brewdog and Third Wave Coffee.</div>
+      </div>
+      <div class="row reveal">
+        <div class="figure">1M+</div>
+        <div class="copy"><b>Followers per platform</b> built for the Pro Kabaddi League, with peak concurrent viewership of 1&nbsp;crore.</div>
+      </div>
+      <div class="row reveal">
+        <div class="figure">4 mo</div>
+        <div class="copy"><b>To launch Disney+ Hotstar in Singapore</b> — lifecycle comms and CRM designed and optimised from the ground up.</div>
+      </div>
+      <div class="row reveal">
+        <div class="figure">+75%</div>
+        <div class="copy"><b>ROI improvement at SprintCo</b> with CAC halved — performance strong enough to attract acquisition interest from Livspace.</div>
+      </div>
+      <div class="row reveal">
+        <div class="figure">1st</div>
+        <div class="copy"><b>Sports-league chatbot in India</b>, built with Meta for fan engagement — plus fantasy games monetised through Dream11.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Where I've built</span>
+      <h2>Twelve years, three growth stages.</h2>
+    </div>
+
+    <div class="roles">
+
+      <div class="role reveal">
+        <div class="meta">
+          <div class="when">Aug 2023 — Present</div>
+          <div class="co">CoverSure</div>
+          <div class="where">Mumbai · Insurtech</div>
+        </div>
+        <div class="body">
+          <div class="title">Head of Growth &amp; Marketing</div>
+          <div class="context">India's first AI-led insurance advisory &amp; risk management firm · ₹1,000+ Cr insurance under management</div>
+          <ul>
+            <li>Redesigned product journeys, lifting <b>onboarding and activation by 50%</b>.</li>
+            <li>Drove <b>25% organic growth</b> through Reddit, Quora, search and AI-engine optimisation.</li>
+            <li>Lowered <b>CAC to roughly 1/10th</b> of the category benchmark.</li>
+            <li>Built the <b>Martech and analytics stack from scratch</b>; led a 10-member cross-functional growth team.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal">
+        <div class="meta">
+          <div class="when">Jun 2021 — Jan 2023</div>
+          <div class="co">SprintCo</div>
+          <div class="where">Mumbai · F&amp;B design-build</div>
+        </div>
+        <div class="body">
+          <div class="title">Co-founder &amp; CMO</div>
+          <div class="context">F&amp;B-focused design-to-build firm · India's largest portfolio in the sector · competing with Livspace &amp; Homelane</div>
+          <ul>
+            <li>Launched the Build vertical and scaled revenue <b>₹40L → ₹12Cr in two years</b>.</li>
+            <li>Expanded the client base <b>10 → 120</b> across 2,000+ restaurants.</li>
+            <li>Cut <b>CAC by 50%</b> and improved <b>ROI by 75%</b>, drawing acquisition interest from Livspace.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal">
+        <div class="meta">
+          <div class="when">May 2016 — Jun 2021</div>
+          <div class="co">Disney Star</div>
+          <div class="where">Mumbai · Sports &amp; media</div>
+        </div>
+        <div class="body">
+          <div class="title">Head of League Marketing — Pro Kabaddi League</div>
+          <div class="context">360° marketing across 10+ national &amp; international tournaments</div>
+          <ul>
+            <li>Scaled digital to <b>1M+ followers per platform</b> and <b>200% YoY MAU growth</b> for the PKL app.</li>
+            <li>Grew national awareness of the sport to <b>over 90% in three years</b>.</li>
+            <li>Partnered with Meta to launch <b>India's first sports-league fan chatbot</b>.</li>
+            <li>Launched fantasy games, opening a <b>monetised channel via Dream11</b>; IAMAI award for best mobile website.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal">
+        <div class="meta">
+          <div class="when">Oct 2020 — Jan 2021</div>
+          <div class="co">Disney+ Hotstar</div>
+          <div class="where">SE Asia · OTT</div>
+        </div>
+        <div class="body">
+          <div class="title">CRM Manager</div>
+          <div class="context">Market launch, Singapore</div>
+          <ul>
+            <li>Drove the <b>Singapore launch in four months</b>, designing lifecycle communications and CRM optimisation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal">
+        <div class="meta">
+          <div class="when">Aug 2011 — Aug 2014</div>
+          <div class="co">CCCL</div>
+          <div class="where">India · Construction</div>
+        </div>
+        <div class="body">
+          <div class="title">Planning Engineer</div>
+          <div class="context">Where the numbers habit started</div>
+          <ul>
+            <li>Managed <b>₹7B projects</b>, led a 12-member team and delivered <b>₹15M in cost savings</b>.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="col reveal">
+      <span class="eyebrow">In my own words</span>
+      <p class="big" style="margin-top:18px;">An <em>engineer who became a marketer</em> — which is probably why I trust numbers more than narratives.</p>
+    </div>
+    <div class="col reveal">
+      <p>I've spent my career on the hardest parts of the growth curve: the 0→1 where nothing exists yet, the 1→10 where a product has to find its market, and the 10→100 where it has to scale without breaking. I've done it inside a global media company, a venture-watched insurtech, and a company I co-founded.</p>
+      <p>What carries across all of it is range — performance marketing, retention and CRM, brand building, ATL/BTL, SEO and ASO, PR — and a habit of building the Martech and analytics underneath so growth is measurable, not just busy. I've built teams and stacks from scratch more than once.</p>
+      <p>Lately I've been leaning hard into AI, both as a channel (AI-engine optimisation already drives organic growth for me) and as a craft, with certifications across generative AI, large language models and transformer architectures.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section id="toolkit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How I work</span>
+      <h2>Strategy on top, instrumentation underneath.</h2>
+    </div>
+
+    <div class="grid-2">
+      <div class="reveal">
+        <div class="lbl-sm">Core competencies</div>
+        <ul class="comp-list">
+          <li>Growth strategy <span>0→1 · 1→10 · 10→100</span></li>
+          <li>Brand &amp; product marketing <span>ATL · BTL · PR</span></li>
+          <li>Retention &amp; lifecycle / CRM <span>CLCM</span></li>
+          <li>Performance marketing <span>SEO · ASO · paid</span></li>
+          <li>Martech &amp; analytics <span>20+ tools</span></li>
+          <li>Team leadership &amp; cross-functional GTM <span>0→10 teams</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="lbl-sm">Martech &amp; analytics stack</div>
+        <div class="tags">
+          <span class="tag">AppsFlyer</span>
+          <span class="tag">CleverTap</span>
+          <span class="tag">MoEngage</span>
+          <span class="tag">Mixpanel</span>
+          <span class="tag">Amplitude</span>
+          <span class="tag">MS Clarity</span>
+          <span class="tag">Hotjar</span>
+          <span class="tag">Meltwater</span>
+          <span class="tag">Zoho</span>
+          <span class="tag">LeadSquared</span>
+        </div>
+
+        <div class="certs">
+          <div class="lbl-sm">AI certifications</div>
+          <div class="tags">
+            <span class="tag">Generative AI</span>
+            <span class="tag">Generative AI Studio</span>
+            <span class="tag">Large Language Models</span>
+            <span class="tag">Transformer Models &amp; BERT</span>
+            <span class="tag">Encoder–Decoder Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Foundations</span>
+      <h2>Education.</h2>
+    </div>
+    <div class="edu">
+      <div class="card reveal">
+        <div class="deg">MBA</div>
+        <div class="sch">Indian School of Business (ISB), Hyderabad</div>
+        <div class="yr">2015 — 2016</div>
+      </div>
+      <div class="card reveal">
+        <div class="deg">B.Tech, Civil Engineering</div>
+        <div class="sch">National Institute of Technology, Hamirpur</div>
+        <div class="yr">2007 — 2011</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="eyebrow">Let's talk</span>
+    <h2 style="font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-0.02em;margin:18px 0 0;max-width:18ch;line-height:1.06;">Have a product that needs a growth curve?</h2>
+    <p style="max-width:50ch;margin:20px 0 0;">I'm based in Mumbai and open to growth and marketing leadership conversations. The fastest way to reach me is below.</p>
+    <div class="contact-links">
+      <a class="primary" href="mailto:swatigusain05@gmail.com">swatigusain05@gmail.com</a>
+      <a href="tel:+919582206862">+91 95822 06862</a>
+      <a href="https://www.linkedin.com/in/swatigusain-64782335" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>Swati Gusain — Growth &amp; Marketing Leader</span>
+    <span>Mumbai, India</span>
+  </div>
+</footer>
+
+<script>
+  // sticky bar border on scroll
+  const bar = document.getElementById('bar');
+  window.addEventListener('scroll', () => {
+    bar.classList.toggle('scrolled', window.scrollY > 8);
+  }, {passive:true});
+
+  // reveal on scroll
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = (Math.min(i, 4) * 60) + 'ms';
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
+    items.forEach(el => io.observe(el));
+  }
+
+  // count-up for hero stats (skipped under reduced motion)
+  function countUp(el){
+    const to = parseInt(el.dataset.to, 10);
+    if (reduce){ el.textContent = to; return; }
+    const dur = 1100, start = performance.now();
+    function tick(now){
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(eased * to);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  const counts = document.querySelectorAll('.count');
+  if ('IntersectionObserver' in window){
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting){ countUp(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:0.6});
+    counts.forEach(el => cio.observe(el));
+  } else {
+    counts.forEach(el => el.textContent = el.dataset.to);
+  }
+</script>
+</body>
+</html>
